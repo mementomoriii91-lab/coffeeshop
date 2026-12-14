@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francis Coffee Shop ☕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #f8f4ee;
+        }
+
+        /* 🧭 Navigation Bar */
+        nav {
+            background-color: #4b2e1b;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d4a373;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 28px;
+            font-size: 17px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d4a373;
+        }
+
+        /* 🎯 Hero Section */
+        .hero {
+            min-height: 85vh;
+            background: linear-gradient(rgba(75, 46, 27, 0.75), rgba(75, 46, 27, 0.75)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1000');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 54px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin-bottom: 32px;
+        }
+
+        .btn {
+            background-color: #d4a373;
+            color: #2c1810;
+            padding: 14px 32px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.06);
+        }
+
+        /* 📌 Section Common Style */
+        section {
+            padding: 70px 6%;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #4b2e1b;
+            font-size: 34px;
+            margin-bottom: 45px;
+        }
+
+        /* ☕ About Section */
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 22px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .about h2 {
+            color: #4b2e1b;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .about p {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* 📜 Menu Section */
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 28px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .menu-card-content {
+            padding: 22px;
+        }
+
+        .menu-card h3 {
+            color: #4b2e1b;
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .menu-card .price {
+            color: #d4a373;
+            font-weight: bold;
+            font-size: 19px;
+        }
+
+        .menu-card p {
+            color: #666;
+            margin: 10px 0;
+        }
+
+        /* 📞 Contact Section */
+        .contact {
+            background-color: #4b2e1b;
+            color: white;
+            text-align: center;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact p {
+            max-width: 550px;
+            margin: 0 auto 25px;
+            font-size: 17px;
+        }
+
+        /* 🦶 Footer */
+        footer {
+            background-color: #2c1810;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* 📱 Mobile Responsive */
+        @media(max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 38px;
+            }
+            .about {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo"> Francis Coffe Shop </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div>
+            <h1>Freshly Brewed Happiness ☕</h1>
+            <p>Start your day with our carefully handcrafted coffee, made with love and the finest beans from all over the world.</p>
+            <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2 class="section-title">About Us</h2>
+        <div class="about">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900" alt="Coffee">
+            <div>
+                <h2>Where every cup tells a story</h2>
+                <p>
+                    Francis Coffee Shop was founded because of our deep passion for great coffee. We carefully select, roast, and brew every single cup to bring you the richest, smoothest flavors. Whether you are here to study, work, or just relax, our cozy shop is always ready to welcome you!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="menu-container">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=700" alt="Cappuccino">
+                <div class="menu-card-content">
+                    <h3>Cappuccino</h3>
+                    <p>Rich espresso with silky, frothy milk</p>
+                    <div class="price">₱120</div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700" alt="Latte">
+                <div class="menu-card-content">
+                    <h3>Café Latte</h3>
+                    <p>Smooth and creamy milk coffee</p>
+                    <div class="price">₱130</div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=700" alt="Mocha">
+                <div class="menu-card-content">
+                    <h3>Mocha</h3>
+                    <p>Coffee mixed with delicious chocolate</p>
+                    <div class="price">₱145</div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?w=700" alt="Americano">
+                <div class="menu-card-content">
+                    <h3>Americano</h3>
+                    <p>Pure, simple, strong black coffee</p>
+                    <div class="price">₱100</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Visit Us</h2>
+        <p>📍 Baranggay Addition Hills, Mandaluyong City<br>⏰ Open Daily: 7:00 AM – 10:00 PM<br>📞 Phone: +63 9XX XXX XXXX</p>
+        <a href="#" class="btn">Message Us</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Francis Coffee Shop. All Rights Reserved. ☕</p>
+    </footer>
+</body>
+</html>
